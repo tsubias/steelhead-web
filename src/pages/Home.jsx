@@ -11,8 +11,9 @@ export default function Home() {
         <div className="content">
           <h1>Closed Beta</h1>
           <p className="subtitle">
-            Fall <span className="accent">2026</span>
+            Q1 <span className="accent">2027</span>
           </p>
+          <p className="launch-teaser">Launch Q2 2027</p>
         </div>
       </main>
 

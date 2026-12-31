@@ -35,7 +35,7 @@ export default function JobTicketHeader() {
           <div className="w-2.5 h-2.5 rounded-full bg-[#1A202C] border border-[#CBD5E0] shadow-inner shrink-0" />
           <div className="h-1 sm:h-1.5 flex-1 bg-gradient-to-r from-[#A0AEC0] via-[#E2E8F0] to-[#A0AEC0] rounded-full border border-[#718096]" />
           <span className="text-[9px] sm:text-[10px] font-mono tracking-widest text-[#E2E8F0] uppercase font-bold select-none shrink-0">
-            JOB TICKET // NO. 2026-Q4
+            Service Request // Beta
           </span>
           <div className="h-1 sm:h-1.5 flex-1 bg-gradient-to-r from-[#A0AEC0] via-[#E2E8F0] to-[#A0AEC0] rounded-full border border-[#718096]" />
           <div className="w-2.5 h-2.5 rounded-full bg-[#1A202C] border border-[#CBD5E0] shadow-inner shrink-0" />
